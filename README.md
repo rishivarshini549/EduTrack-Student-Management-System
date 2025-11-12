@@ -7,7 +7,6 @@ assignments and grades for a particular college.It uses Node.js for backend and 
 The purpose of this application is to automate the existing manual system by the help of computerized equipment and full-fledged computer software, fulfilling their requirements, so that their valuable data/information can be stored for a longer period with easy accessing and manipulation of the same. The required software and hardware are easily available and easy to work with.
 
 
-**SEE THE COMPLETE REPORT HERE** [Report](docs/CMSNSIT_Report.pdf)
 
 
 ## Product Features and User Classifications
@@ -54,7 +53,7 @@ We are using MySQL as our database. The main objective of this project is to use
 
 -------------------------------------------------------------------------------
 
-**SEE THE COMPLETE REPORT HERE** [Report](docs/CMSNSIT_Report.pdf)
+
 
 
 
