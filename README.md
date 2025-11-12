@@ -1,4 +1,4 @@
-# CUMS_DBMS
+# Student Management Site Using Mysql
 🏰 A College Management Site (DBMS) using Node and Mysql.
 
 A college management system (web application) that provides complete funtionality to manage enrollment, students, faculty, attendance, fees, scheduling,
